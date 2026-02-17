@@ -1,0 +1,6 @@
+Create database ShoppingCard;
+create table ShoppingCard(
+Name varchar(20),
+Model varchar(20) ,
+price int(11)
+);

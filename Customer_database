@@ -1,0 +1,32 @@
+DROP Database Customer;
+CREATE DATABASE Customer;
+USE Customer;
+CREATE TABLE Customer (
+  `UserName` varchar(11),
+  `email` varchar(30),
+  `password` varchar(15),
+  'isAdmin' tinyint(1),
+
+);
+
+INSERT INTO Customer (`UserName`, `email`, `password`,'isAdmin') VALUES
+('Alpero', 'email', 'buket18',1),
+('Arda', 'email', 'buket18',0),
+('Buket', 'email2', 'buket18',0);
+
+
+
+Select *
+from Customer;
+
+
+
+//Output of customer database
+
+UserName,email,password,isAdmin
+Alpero,email,buket18,1
+Arda,email,buket18,0
+Buket,email2,buket18,0
+Öykü,zeynepoykuerdem@gmail.com,buket16,0
+Serra,email3,serra18,1
+

@@ -1,0 +1,33 @@
+DROP Database Product;
+CREATE DATABASE Product;
+USE Product;
+CREATE TABLE Product (
+  `ProductName` varchar(30),
+  `Model` char(30),
+  `price` INT
+);
+
+INSERT INTO Product (`ProductName`, `Model`, `price`) VALUES
+('Kyrie 5 Team White Black ', 'Kyrie 5', 2500),
+('Lebron Witness 6 Platinum', 'Lebron Witness 6', 3000),
+('Zoom Freak 4 University Red', 'Zoom Freak 4', 2800);
+
+
+Select *
+from Product;
+
+// Output of the current product database
+
+Kyrie 5 Team White Black 	Kyrie 5	2500
+Lebron Witness 6 Platinum	Lebron Witness 6	3000
+Zoom Freak 4 University Red	Zoom Freak 4	2800
+New Balance	530	2400
+New Balance	510	2000
+Product 1	Model 1	1000
+Product 2	Model 2	2000
+Product 3	Model 3	3000
+Product 4	Model 4	4000
+Nıke	Metcon8	2449
+Nıke	Dunk	23
+Converse	Stars	3500
+Adidas	Fly	2000
